@@ -24,7 +24,7 @@ export const NAV_ITEMS: NavItem[] = [
 export const PROFILE_DATA: ProfileData = {
   name: 'Nadar Khan',
   headline: 'Civil Engineer | Researcher | GenAI App Developer',
-  bio: 'MS in Construction Engineering & Management from NUST Islamabad and Gold Medalist in BS Civil Engineering from SUIT Peshawar. Published researcher in a Q1 Elsevier journal focusing on System Dynamics modeling in circular construction, alongside hands-on site execution, quantity verification, and billing experience, plus practical Generative AI and automation tools for civil engineering workflows.',
+  bio: 'MS in Construction Engineering & Management from NUST Islamabad and Gold Medalist in BS Civil Engineering from SUIT Peshawar. Published researcher in a Q1 Elsevier journal on System Dynamics modeling of social sustainability in circular construction transitions, bringing hands-on experience in project scheduling, site execution, quantity verification, and billing alongside building Generative AI tools for civil engineering workflows using structured prompt engineering.',
   location: 'Pakistan',
   email: 'ce16.nadarkhan@gmail.com',
   phoneDisplay: '+92 313 7376788',

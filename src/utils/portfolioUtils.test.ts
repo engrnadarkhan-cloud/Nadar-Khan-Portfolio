@@ -98,8 +98,11 @@ test('formatAuthorsList highlights the target researcher', () => {
   assert.equal(formatted[1].isHighlighted, false);
 });
 
-test('getTagToneClass cycles cleanly across distinct color classes and bio mentions System Dynamics modeling', () => {
-  assert.ok(PROFILE_DATA.bio.includes('System Dynamics modeling'));
+test('getTagToneClass cycles cleanly across distinct color classes and bio matches exact updated hero intro', () => {
+  assert.equal(
+    PROFILE_DATA.bio,
+    'MS in Construction Engineering & Management from NUST Islamabad and Gold Medalist in BS Civil Engineering from SUIT Peshawar. Published researcher in a Q1 Elsevier journal on System Dynamics modeling of social sustainability in circular construction transitions, bringing hands-on experience in project scheduling, site execution, quantity verification, and billing alongside building Generative AI tools for civil engineering workflows using structured prompt engineering.',
+  );
   const t0 = getTagToneClass(0);
   const t1 = getTagToneClass(1);
   const t2 = getTagToneClass(2);
