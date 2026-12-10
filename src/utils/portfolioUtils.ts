@@ -81,12 +81,12 @@ export async function copyTextToClipboard(text: string): Promise<boolean> {
 }
 
 const TAG_TONE_CLASSES = [
-  'border-cyan-500/35 bg-cyan-50/90 text-cyan-800 dark:border-cyan-400/30 dark:bg-cyan-500/12 dark:text-cyan-300',
-  'border-violet-500/35 bg-violet-50/90 text-violet-800 dark:border-violet-400/30 dark:bg-violet-500/12 dark:text-violet-300',
-  'border-emerald-500/35 bg-emerald-50/90 text-emerald-800 dark:border-emerald-400/30 dark:bg-emerald-500/12 dark:text-emerald-300',
-  'border-amber-500/35 bg-amber-50/90 text-amber-800 dark:border-amber-400/30 dark:bg-amber-500/12 dark:text-amber-300',
-  'border-sky-500/35 bg-sky-50/90 text-sky-800 dark:border-sky-400/30 dark:bg-sky-500/12 dark:text-sky-300',
-  'border-rose-500/35 bg-rose-50/90 text-rose-800 dark:border-rose-400/30 dark:bg-rose-500/12 dark:text-rose-300',
+  'border-cyan-500/50 bg-cyan-100/80 text-cyan-900 dark:border-cyan-400/45 dark:bg-cyan-500/20 dark:text-cyan-200',
+  'border-violet-500/50 bg-violet-100/80 text-violet-900 dark:border-violet-400/45 dark:bg-violet-500/20 dark:text-violet-200',
+  'border-emerald-500/50 bg-emerald-100/80 text-emerald-900 dark:border-emerald-400/45 dark:bg-emerald-500/20 dark:text-emerald-200',
+  'border-amber-500/55 bg-amber-100/85 text-amber-900 dark:border-amber-400/50 dark:bg-amber-500/20 dark:text-amber-200',
+  'border-sky-500/50 bg-sky-100/80 text-sky-900 dark:border-sky-400/45 dark:bg-sky-500/20 dark:text-sky-200',
+  'border-rose-500/50 bg-rose-100/80 text-rose-900 dark:border-rose-400/45 dark:bg-rose-500/20 dark:text-rose-200',
 ] as const;
 
 export function getTagToneClass(index: number): string {

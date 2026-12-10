@@ -179,4 +179,17 @@ test('all portfolio external URLs match exact verified links character-for-chara
     CERTIFICATION_ITEMS[4].url,
     'https://drive.google.com/file/d/1F4eJcNTHVi6CZmAb2LMKq6OviIfuKChk/view?usp=drive_link',
   );
+
+  assert.deepEqual(EXPERIENCE_ITEMS[0].roleTags, [
+    'Project Scheduling',
+    'FIDIC Contracts',
+    'Quantity Verification',
+    'Running Bills',
+    'QA/QC & Execution',
+  ]);
+  assert.deepEqual(EXPERIENCE_ITEMS[1].roleTags, [
+    'Site Supervision',
+    'Drawing Execution',
+    'Quality Checks',
+  ]);
 });

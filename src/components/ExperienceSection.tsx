@@ -68,7 +68,7 @@ export function ExperienceSection({ onOpenDocument: _onOpenDocument }: Experienc
                   {item.roleTags.map((tag, tagIndex) => (
                     <span
                       key={tag}
-                      className={`rounded-md border px-2 py-0.5 font-mono text-[11px] font-medium ${getTagToneClass(tagIndex + 2)}`}
+                      className={`rounded-md border px-2.5 py-0.5 font-mono text-[11px] font-medium ${getTagToneClass(tagIndex + index * 3)}`}
                     >
                       {tag}
                     </span>

@@ -93,9 +93,15 @@ export const EXPERIENCE_ITEMS: ExperienceItem[] = [
     location: 'Battagram, KP',
     role: 'Senior Civil Engineer',
     period: 'Jan 2025 – Present',
-    roleTags: ['Field Execution', 'Quantity Verification', 'Running Bills', 'QA/QC'],
+    roleTags: [
+      'Project Scheduling',
+      'FIDIC Contracts',
+      'Quantity Verification',
+      'Running Bills',
+      'QA/QC & Execution',
+    ],
     bullets: [
-      'Supervise field execution, quantity verification, and billing documentation for public-sector civil works in accordance with contract drawings and specifications.',
+      'Supervise field execution, project scheduling, quantity verification, and billing documentation for public-sector civil works in accordance with contract drawings and specifications.',
       'Coordinate with site teams, subcontractors, and client engineers to maintain quality assurance and steady site progress.',
     ],
     certificateUrl: 'https://drive.google.com/file/d/1n4NvH7RezAS6BzzVNetFsiFcLx4fYKbG/view?usp=drive_link',
@@ -108,7 +114,7 @@ export const EXPERIENCE_ITEMS: ExperienceItem[] = [
     location: 'Battagram, KP',
     role: 'Site Engineer',
     period: 'Dec 2020 – Aug 2022',
-    roleTags: ['Bills of Work', 'Site Supervision', 'Quality Checks', 'Subcontractors'],
+    roleTags: ['Site Supervision', 'Drawing Execution', 'Quality Checks'],
     bullets: [
       'Prepared bills of work as per specifications and supervised daily on-site construction activities according to engineering drawings.',
       'Conducted routine quality checks and coordinated with subcontractors to manage day-to-day site operations.',
